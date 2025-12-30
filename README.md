@@ -1,6 +1,6 @@
 # Neural Architecture Search with Differential Evolution
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_COLAB_LINK_HERE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/Omar-Camara/nas-differential-evolution/blob/main/notebooks/Neural_Architecture_Search_DE.ipynb)
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](YOUR_HF_SPACE_LINK_HERE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
@@ -8,12 +8,12 @@
 
 Automated neural network architecture discovery using Differential Evolution. Achieved **69.91% accuracy** on UCI Adult dataset, beating random search baseline by **+0.88%** and discovering a novel efficiency-complexity tradeoff.
 
-![NAS Results](results/search_results.png)
+![NAS Results](results/search_progress.png)
 
 ## 🎯 Quick Links
 
 - **📊 [Live Interactive Demo](https://huggingface.co/spaces/Username273183/nas-differential-evolution)** ← Try it now!
-- **📓 [Full Colab Notebook](YOUR_COLAB_LINK)** ← Run experiments yourself
+- **📓 [Full Colab Notebook](https://github.com/Omar-Camara/nas-differential-evolution/blob/main/notebooks/Neural_Architecture_Search_DE.ipynb)** ← Run experiments yourself
 
 ## 🌟 Highlights
 
@@ -209,7 +209,7 @@ The ablation "failure" became the project's most interesting finding. **Lesson**
 
 ## 📚 Documentation
 
-- **[Colab Notebook](YOUR_COLAB_LINK)**: Fully reproducible experiments with detailed explanations
+- **[Colab Notebook](https://github.com/Omar-Camara/nas-differential-evolution/blob/main/notebooks/Neural_Architecture_Search_DE.ipynb)**: Fully reproducible experiments with detailed explanations
 - **[Live Demo](https://huggingface.co/Username273183)**: Interactive exploration of results
 
 ## 🤝 Contributing
@@ -282,4 +282,4 @@ If you find this project useful, please consider giving it a star! ⭐
 
 **Built with ❤️ using PyTorch, Differential Evolution, and a lot of GPU hours**
 
-*Last updated: December 2024*
+*Last updated: December 2025*
