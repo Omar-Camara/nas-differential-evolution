@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "timestamp": "2025-12-29 19:06:25",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "main_results": {
+    "best_architecture": [
+      18,
+      31,
+      31
+    ],
+    "best_accuracy": 0.6996992921829224,
+    "search_time": 2101.4877593517303,
+    "evaluations": 68
+  },
+  "random_search": {
+    "de_accuracy": 0.6996992921829224,
+    "rs_accuracy": 0.6903390884399414,
+    "advantage": 0.9360203742980966
+  },
+  "ablation_study": {
+    "Full System": {
+      "accuracy": 0.6991874372959137,
+      "time": 2145.0194108486176,
+      "architecture": [
+        37,
+        29,
+        14
+      ]
+    },
+    "No LR Scheduler": {
+      "accuracy": 0.698995510339737,
+      "time": 2123.9741399288177,
+      "architecture": [
+        19,
+        36,
+        25
+      ]
+    },
+    "No Adaptive DE": {
+      "accuracy": 0.6991234815120697,
+      "time": 1984.5844185352325,
+      "architecture": [
+        30,
+        25,
+        25
+      ]
+    },
+    "Single Trial": {
+      "accuracy": 0.6996992921829224,
+      "time": 1030.255119085312,
+      "architecture": [
+        59,
+        19,
+        2
+      ]
+    },
+    "Minimal": {
+      "accuracy": 0.6994433498382568,
+      "time": 1001.9865276813507,
+      "architecture": [
+        23,
+        46,
+        11
+      ]
+    }
+  }
+}
